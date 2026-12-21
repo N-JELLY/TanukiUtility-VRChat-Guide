@@ -26,6 +26,10 @@ VRChatのワールドに、鏡、筆、動画プレイヤー、画像共有タ�
 
 表のパスは `Assets/Tanuki_no_happado/TanukiGimmicks/` からの相対パスです。ご自身のワールドのシーンに配置してください。
 
+操作盤は大型、立て札、壁掛け、[手持ち](ControlPanel.md#手持ち操作盤)の4種類です。画像を見せたいときは**画像共有タブレット**、手元で道具や照明を操作したいときは**手持ち操作盤**を選びます。
+
+初期設定では、鏡と動画プレイヤーは自分の画面で、筆と画像共有タブレットは全員の画面で出し入れします。[道具ごとの設定](ControlPanel.md#道具の出し入れと共有範囲)を変えると、描いた線を残して自分の画面だけ筆を片付けることもできます。
+
 ## Unityや展示室で道具を探す
 
 | 商品名 | Unityの「配置する」で選ぶ項目 | 展示室の操作盤 |
@@ -42,7 +46,7 @@ VRChatのワールドに、鏡、筆、動画プレイヤー、画像共有タ�
 
 制作時の環境は Unity 2022.3.22f1、Built-in Render Pipeline（Linear）、VRChat Worlds SDK 3.10.6（UdonSharpを含む）、TextMeshPro 3.0.6 です。
 
-1. `TanukiGimmicks.unitypackage` を用意します。ZIPで受け取った場合は先に展開します。既存のワールドに導入するときは、先にプロジェクトのバックアップを取っておくと安心です。
+1. BOOTHから `TanukiGimmicks_20261221.zip` をダウンロードして展開します。中にある `TanukiGimmicks.unitypackage` を手順3で使います。既存のワールドを更新する場合は、先にプロジェクトのバックアップを取っておきます。
 2. VRChat Creator Companion（VCC）などで **Worlds SDK** が入ったワールド用プロジェクトを開き、設置先のシーンを開きます。
 3. Unity上部の **Assets → Import Package → Custom Package…** で `.unitypackage` を選びます。インポート画面では共通素材や関連ファイルも含め、すべてを選んで **Import** を押します。
 4. TextMeshProの初期設定を求められたら **Import TMP Essentials** を実行します。後から実行する場合は **Window → TextMeshPro → Import TMP Essential Resources** を選びます。
