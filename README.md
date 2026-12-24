@@ -48,7 +48,7 @@ Unityの「配置する」には、商品名と同じ名前で並んでいます
 
 制作時の環境は Unity 2022.3.22f1、Built-in Render Pipeline（Linear）、VRChat Worlds SDK 3.10.6（UdonSharpを含む）、TextMeshPro 3.0.6 です。
 
-1. BOOTHから `TanukiGimmicks_20261221.zip` をダウンロードして展開します。中にある `TanukiGimmicks.unitypackage` を手順3で使います。
+1. BOOTHから `TanukiGimmicks_20261225.zip` をダウンロードして展開します。中にある `TanukiGimmicks.unitypackage` を手順3で使います。
 2. VRChat Creator Companion（VCC）などで **Worlds SDK** が入ったワールド用プロジェクトを開き、設置先のシーンを開きます。
 3. Unity上部の **Assets → Import Package → Custom Package…** で `.unitypackage` を選びます。インポート画面では共通素材や関連ファイルも含め、すべてを選んで **Import** を押します。
 4. TextMeshProの初期設定を求められたら **Import TMP Essentials** を実行します。後から実行する場合は **Window → TextMeshPro → Import TMP Essential Resources** を選びます。
