@@ -86,7 +86,13 @@ Unity上部の「Tanuki Gimmicks → 狸道具の設定」を開きます。鏡�
 
 ### 置いた直後の確認例
 
-PCで鏡を試すには、シーンを保存し、Unityの「VRChat SDK → Show Control Panel」を開きます。「Builder」で「Build & Test Your World」を選び、「Build & Test」を押します。鏡の正面に立ち、右の木札を押してください。木枠を残したまま、自分の姿が消え、もう一度押すと映れば成功です。
+PCで鏡を試すには、シーンを保存し、Unityの「VRChat SDK → Show Control Panel」を開きます。「Builder」で「Build & Test Your World」を選び、「Build & Test」を押します。
+
+初期設定のままなら、入室時は反射がオフです。鏡の正面に立ち、右側の木札で次の順に確認します。
+
+1. 木札は「切」で、木枠と銅鏡風の面が見えます。
+2. 木札を押すと「入」に変わり、自分の姿と背景が映ります。
+3. もう一度押すと「切」に戻ります。反射が止まり、木枠と銅鏡風の面が残ります。
 
 [鏡が映らない](Mirror.md#うまくいかないとき) ／ [筆で描けない](Pen.md#うまくいかないとき) ／ [動画が再生されない](VideoPlayer.md#再生できないとき) ／ [画像が出ない](ImagePad.md#うまくいかないとき)
 
